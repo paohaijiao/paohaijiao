@@ -1,28 +1,17 @@
 > **[中文](./README-CN.md)**
-# 👋 Hi, I'm Martin 🌶️
-
-📍 Chengdu, China | 💻 Independent Java Developer
+# JQuick Ecosystem
 
 🌐 **Official Website: [https://www.jquick.org/](https://www.jquick.org/)**
-
-**5 projects officially featured in [Awesome Java](https://github.com/akullpp/awesome-java)** (jquick-curl · jquick-pdf · jquick-java · jquick-excel · jquick-sql)  
 
 > ⚠️ **Notice**: **jquick-curl** has been donated to the **[Dromara community](https://github.com/dromara)**.
 > Please visit the Dromara organization to **fork / star / contribute / open issues** for jquick-curl:
 > 👉 **[dromara/jquick-curl](https://github.com/dromara/jquick-curl)**
-> 
 
-Actively maintaining 15+ repositories
-
-I build Java infrastructure, developer tools, and runtime systems — from language runtimes and query engines to network gateways and high-performance data processing.
-
-I focus on building infrastructure that makes complex engineering tasks simpler, faster, and easier to integrate.
-
-**Core methodology: declarative configuration-driven development** — you just "declare" what you want using XML or annotations, and the jquick toolchain automatically handles the rest of the complex execution logic.
+**Core methodology: declarative configuration-driven development** — declare what you need using XML or annotations, and the jquick toolchain automatically handles the rest of the complex execution logic.
 
 **End-to-end infrastructure coverage**: from data collection (jquick-curl / jquick-connector), processing and aggregation (jquick-transform-function / jquick-java), persistence to database (jquick-datasource / jquick-mybatis), to final visualization (jquick-pdf / jquick-bi) — the entire process is seamlessly connected. Among them, **jquick-sql** serves as a **distributed federated virtual data warehouse engine**, providing a unified query entry for heterogeneous data sources at the upper layer and shielding underlying differences.
 
-I believe in **"less is more"**: each tool solves exactly one problem, and solves it cleanly and thoroughly.
+**Design principle: less is more** — each tool solves exactly one problem, and solves it cleanly and thoroughly.
 
 ---
 
@@ -51,15 +40,6 @@ I believe in **"less is more"**: each tool solves exactly one problem, and solve
                 |             |             |
            jquick-curl   jquick-excel   jquick-pdf
 ```
-
-## 📊 Open Source Commitment
-
-| Metric | Data |
-|--------|------|
-| Total Stars | 2,000+ |
-| Awesome Java inclusions | 5 projects |
-| Actively maintained repos | 15+ |
-| Commits in the last year | 1,900+ |
 
 ---
 
@@ -95,14 +75,6 @@ I believe in **"less is more"**: each tool solves exactly one problem, and solve
 
 ---
 
-## 🌐 Contact Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/paohaijiao)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:goudingcheng@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/601162366686)
-
----
-
 ## 📌 Current Projects
 
 > 📦 All projects follow: **lightweight dependencies, low intrusion, out-of-the-box**
@@ -127,20 +99,7 @@ I believe in **"less is more"**: each tool solves exactly one problem, and solve
 
 ---
 
-## 📊 GitHub Stats
-- **1,900+** commits in the past year
-- Actively maintaining **15+** Java open-source repositories
-- Focus areas: lightweight tools, developer productivity, enterprise Java infrastructure
-
----
-
 ## 🧭 Philosophy
 
 > **Simple, reliable, practical.**  
 > The purpose of tools is to let developers forget about the tools themselves and focus on the real business logic.
-
-I don't chase flashy tech. I pursue this — when you next face those "have-to-do-but-don't-want-to-spend-time-on" tasks like Excel, HTTP, or SQL, you'll remember "there's a tool that can handle it", and wrap it up within 5 minutes.
-
----
-
-*Last updated: Winter 2026 · Continuously improving*

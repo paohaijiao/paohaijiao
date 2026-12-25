@@ -1,25 +1,17 @@
 > **[English](./README.md)**
-# 👋 嗨，我是 泡海椒 🌶️
-
-📍 中国·成都 | 💻 Java 基础设施 & 开源工具构建者
+# JQuick 生态
 
 🌐 **官网：[https://www.jquick.org/](https://www.jquick.org/)**
-
-**13 个开源项目 · 累计 2,000+ GitHub Stars**  
-**5 个项目被 [Awesome Java](https://github.com/akullpp/awesome-java) 官方收录**（jquick-curl · jquick-pdf · jquick-java · jquick-excel · jquick-sql）  
-活跃维护 15+ 个仓库
 
 > ⚠️ **公告**：**jquick-curl** 已捐赠 **[Dromara](https://github.com/dromara)** 开源社区。
 > fork / star / 提 Issue / 提 PR 请前往 Dromara 组织：
 > 👉 **[dromara/jquick-curl](https://github.com/dromara/jquick-curl)**
 
-我致力于构建轻量、实用的 Java 工具集——让日常开发中那些"不得不做又不想花时间"的任务，**5 分钟内收工**。
-
-**核心方法论：声明式配置驱动开发** —— 你只需用 XML 或注解“声明”你要什么，剩下的复杂执行逻辑，由 jquick 工具链自动完成。
+**核心方法论：声明式配置驱动开发** —— 只需用 XML 或注解“声明”需求，复杂的执行逻辑由 jquick 工具链自动完成。
 
 **全链路工具覆盖**：从数据采集（jquick-curl / jquick-connector）、加工与汇聚（jquick-transform-function / jquick-java）、持久化落库（jquick-datasource / jquick-mybatis），到最终的可视化呈现（jquick-pdf / jquick-bi），全流程无缝衔接。其中 **jquick-sql** 作为**分布式联邦虚拟数仓引擎**，为上层提供统一的异构数据源查询入口，屏蔽底层差异。
 
-信奉 **"少即是多"**：每个工具只解决一个问题，且解决得干净利落。
+**设计原则：少即是多** —— 每个工具只解决一个问题，且解决得干净利落。
 
 ---
 
@@ -49,16 +41,6 @@
                 |             |             |
            jquick-curl   jquick-excel   jquick-pdf
 ```
-
-
-## 📊 开源投入
-
-| 指标 | 数据 |
-|------|------|
-| 累计 Stars | 2,000+ |
-| Awesome Java 收录 | 5 个项目 |
-| 活跃维护仓库 | 15+ 个 |
-| 近一年提交 | 1,900+ 次 |
 
 ---
 
@@ -93,14 +75,6 @@
 
 ---
 
-## 🌐 与我联系
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/paohaijiao)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:goudingcheng@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/601162366686)
-
----
-
 ## 📌 当前项目
 
 > 📦 所有项目遵循：**轻依赖、低侵入、开箱即用**
@@ -124,22 +98,9 @@
 | [jquick-sql](https://github.com/paohaijiao/jquick-sql) | 分布式联邦逻辑数据仓库查询SQL引擎  | 跨库/跨异构数据源SQL联合分析 | ✅ | [![Stars](https://img.shields.io/github/stars/paohaijiao/jquick-sql?style=flat-square&label=stars)](https://github.com/paohaijiao/jquick-sql) | 否 |
 | [jquick-bi](https://github.com/paohaijiao/jquick-bi) | Jquick-bi 引擎(Vue)  | BI 在线联机分析(开发中) | ✅ | [![Stars](https://img.shields.io/github/stars/paohaijiao/jquick-bi?style=flat-square&label=stars)](https://github.com/paohaijiao/jquick-bi) | 否 |
 
-
----
-## 📊 GitHub 统计
-
-- 过去一年 **1,900+** 次代码提交
-- 活跃维护 **15+** 个 Java 开源仓库
-- 专注领域：轻量级工具、开发者效率、企业级 Java 基础设施
-
 ---
 
 ## 🧭 理念
 
 > **简单、可靠、实用。**  
 > 工具存在的意义，是让开发者忘记工具本身，专注于真正的业务逻辑。
-
-我不追求炫技。我追求的是——当你再次面对 Excel、HTTP、SQL 这些"不得不做又不想花时间"的任务时，会想起"有个工具能搞定"，然后 5 分钟内收工。
-
----
-*最后更新：2026 年冬 · 持续完善中*
